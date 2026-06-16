@@ -1,0 +1,11 @@
+[
+  {"q": "tratamento de dados para cumprimento de obrigação legal", "tipo": "respondivel", "gold": "art7_II"},
+  {"q": "princípio da segurança no tratamento de dados pessoais", "tipo": "respondivel", "gold": "art6_VII"},
+  {"q": "proteção do crédito como hipótese de tratamento de dados", "tipo": "respondivel", "gold": "art7_X"},
+  {"q": "posso usar os dados de uma pessoa sem pedir autorização?", "tipo": "dificil", "gold": "art7_I"},
+  {"q": "tratar dados pessoais para salvar a vida de alguém", "tipo": "dificil", "gold": "art7_VII"},
+  {"q": "uso de dados pessoais em pesquisa acadêmica", "tipo": "dificil", "gold": "art7_IV"},
+  {"q": "qual a multa por dirigir embriagado?", "tipo": "fora_do_acervo", "gold": "ABSTENCAO"},
+  {"q": "qual o horário de funcionamento das agências bancárias?", "tipo": "fora_do_acervo", "gold": "ABSTENCAO"},
+  {"q": "como faço um bolo de cenoura?", "tipo": "fora_do_acervo", "gold": "ABSTENCAO"}
+]
